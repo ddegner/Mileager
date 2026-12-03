@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mileager</string>
+
+    <!-- Navigation -->
+    <string name="nav_trips">Trips</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+    <string name="back">Back</string>
+
+    <!-- Classification -->
+    <string name="classification_business">Business</string>
+    <string name="classification_personal">Personal</string>
+    <string name="classification_not_a_drive">Not a Drive</string>
+    <string name="classification_unreviewed">Unreviewed</string>
+
+    <!-- Trips -->
+    <string name="filter_needs_review">Needs Review (%1$d)</string>
+    <string name="filter_all">All Trips</string>
+    <string name="trips_empty_review">You\'re all caught up. New drives appear here for review.</string>
+    <string name="trips_empty_all">No trips yet. Drives you take are recorded automatically, or add one by hand.</string>
+    <string name="add_trip">Add trip</string>
+    <string name="month_business_total">%1$s business</string>
+    <string name="unknown_place">Unknown place</string>
+    <string name="trip_route">%1$s to %2$s</string>
+    <string name="needs_purpose">Needs a business purpose</string>
+    <string name="swipe_business">Business</string>
+    <string name="swipe_personal">Personal</string>
+
+    <!-- Tracking status -->
+    <string name="status_recording">Recording a drive · %1$s</string>
+    <string name="status_detecting">Watching for a drive…</string>
+    <string name="status_waiting">Automatic tracking is on</string>
+    <string name="status_off">Automatic tracking is off</string>
+    <string name="status_paused">Tracking is paused</string>
+    <string name="action_end_drive">End drive</string>
+    <string name="action_start_drive">Start a drive now</string>
+    <string name="action_turn_on">Turn on</string>
+
+    <!-- Trip detail -->
+    <string name="trip_details">Trip details</string>
+    <string name="field_business_purpose">Business purpose</string>
+    <string name="field_notes">Notes</string>
+    <string name="field_tolls">Tolls</string>
+    <string name="field_parking">Parking</string>
+    <string name="field_distance_override">Corrected distance (%1$s)</string>
+    <string name="field_distance_override_hint">Recorded %1$s. Leave blank to use it.</string>
+    <string name="field_start_address">Start</string>
+    <string name="field_end_address">End</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="delete_trip">Delete trip</string>
+    <string name="delete_trip_confirm">Delete this trip? This cannot be undone.</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="trip_not_found">This trip no longer exists.</string>
+    <string name="attention_title">Recording notes</string>
+    <string name="error_tolls">Tolls must be a number.</string>
+    <string name="error_parking">Parking must be a number.</string>
+    <string name="error_distance">Enter a distance greater than zero.</string>
+    <string name="error_end_before_start">The trip must end after it starts.</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="route_map_description">Route sketch of the recorded drive</string>
+
+    <!-- Manual trip -->
+    <string name="manual_trip_title">Add a missed trip</string>
+    <string name="field_date">Date</string>
+    <string name="field_start_time">Start time</string>
+    <string name="field_end_time">End time</string>
+    <string name="field_distance">Distance (%1$s)</string>
+    <string name="field_classification">Classification</string>
+    <string name="ok">OK</string>
+
+    <!-- Reports -->
+    <string name="report_period">Period</string>
+    <string name="report_business_miles">Business distance</string>
+    <string name="report_business_trips">Business trips</string>
+    <string name="report_mileage_amount">Mileage amount</string>
+    <string name="report_fees">Tolls &amp; parking</string>
+    <string name="report_total">Total</string>
+    <plurals name="report_unresolved">
+        <item quantity="one">%1$d trip in this period still needs review and is not included.</item>
+        <item quantity="other">%1$d trips in this period still need review and are not included.</item>
+    </plurals>
+    <string name="report_custom_rate_needed">Set a mileage rate in Settings to calculate amounts.</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="export_quickbooks">Export QuickBooks CSV</string>
+    <string name="export_nothing">There are no eligible trips to export for this period.</string>
+    <string name="export_share_title">Share mileage report</string>
+    <string name="year_label">%1$d (full year)</string>
+    <string name="report_disclaimer">Mileager keeps records and does the arithmetic. Review your trips before relying on a report; this is not tax advice.</string>
+
+    <!-- Settings -->
+    <string name="settings_tracking">Tracking</string>
+    <string name="settings_automatic">Record drives automatically</string>
+    <string name="settings_automatic_summary">Starts recording when your phone detects driving.</string>
+    <string name="settings_permissions_missing">Grant location (all the time) and physical activity access to record drives automatically.</string>
+    <string name="settings_open_permissions">Review permissions</string>
+    <string name="settings_pause_hour">Pause for 1 hour</string>
+    <string name="settings_pause_day">Pause for 24 hours</string>
+    <string name="settings_resume">Resume tracking</string>
+    <string name="settings_paused_until">Paused until %1$s</string>
+    <string name="settings_units">Units &amp; rate</string>
+    <string name="settings_distance_unit">Distance unit</string>
+    <string name="unit_miles">Miles</string>
+    <string name="unit_kilometers">Kilometers</string>
+    <string name="settings_currency">Currency (ISO code)</string>
+    <string name="settings_currency_invalid">Enter a currency code such as USD or EUR.</string>
+    <string name="settings_rate">Mileage rate per %1$s</string>
+    <string name="settings_rate_irs">Using the IRS business rate (%1$s per mile). Enter your own rate to override it.</string>
+    <string name="settings_rate_invalid">Enter a rate of zero or more.</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_privacy_text">Trips are stored only on this device and in your own encrypted device backup. There is no account, analytics, or app server. Addresses are looked up with the system geocoder using trip endpoints only.</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Track mileage without thinking about it</string>
+    <string name="onboarding_body">Mileager notices when you drive and records the trip on this phone. You review trips when it suits you and export a log for your records.</string>
+    <string name="onboarding_location">Allow location while using the app</string>
+    <string name="onboarding_location_why">Needed to measure the route and distance of each drive.</string>
+    <string name="onboarding_background">Allow location all the time</string>
+    <string name="onboarding_background_why">Lets drives record while Mileager is closed. Android shows this choice in Settings: pick \"Allow all the time\".</string>
+    <string name="onboarding_activity">Allow physical activity</string>
+    <string name="onboarding_activity_why">Lets Mileager start recording when your phone detects driving, without keeping GPS on all day.</string>
+    <string name="onboarding_notifications">Allow notifications</string>
+    <string name="onboarding_notifications_why">Shows a notice while a drive records and when a trip is saved.</string>
+    <string name="onboarding_continue">Continue</string>
+    <string name="onboarding_skip">Not now</string>
+    <string name="onboarding_done">Start using Mileager</string>
+    <string name="onboarding_manual_only">You can still add trips by hand and start drives manually.</string>
+
+    <!-- Notifications -->
+    <string name="channel_tracking">Drive recording</string>
+    <string name="channel_tracking_description">Shown while Mileager watches for or records a drive.</string>
+    <string name="channel_trips">Saved trips</string>
+    <string name="channel_trips_description">Tells you when a drive was saved and is ready to review.</string>
+    <string name="notification_recording_title">Recording drive</string>
+    <string name="notification_detecting_title">Watching for a drive</string>
+    <string name="notification_detecting_text">Recording starts automatically if you are driving.</string>
+    <string name="notification_trip_saved_title">Trip saved</string>
+    <string name="notification_trip_saved_text">%1$s drive ready to review.</string>
+</resources>

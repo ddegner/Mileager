@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 and lower: back up the trip log and settings, never the in-progress GPS checkpoint
+     (it lives in noBackupFilesDir) or export files. -->
+<full-backup-content>
+    <include domain="database" path="." />
+    <include domain="file" path="datastore/user_preferences.preferences_pb" />
+</full-backup-content>

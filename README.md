@@ -22,6 +22,14 @@ See [About Mileager](ABOUT.md), [Support](SUPPORT.md), and the
 - Fresh monthly and annual CSV/PDF exports from the Trips index and monthly mailboxes, plus single-trip PDFs.
 - QuickBooks mileage CSV exports for monthly and annual business trips. See [QuickBooks import instructions and format research](docs/quickbooks-mileage-export.md).
 
+## Android
+
+An early Android port lives in [`android/`](android/README.md). It is written in
+Kotlin with Jetpack Compose and shares the iOS app's review policy, detection
+thresholds and replay fixtures, and CSV/QuickBooks export formats. It builds
+and tests with `cd android && ./gradlew test testDebugUnitTest`, which needs
+no Mac.
+
 ## Build and Test
 
 Use a Mac with Xcode and an installed iOS 26 or newer iPhone Simulator
