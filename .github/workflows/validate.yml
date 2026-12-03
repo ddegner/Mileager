@@ -17,6 +17,8 @@ on:
       - "docs/**"
       - "data/**"
       - "*.md"
+      - "android/**"
+      - ".github/workflows/android.yml"
 
 permissions:
   contents: read
